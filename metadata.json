@@ -1,0 +1,6 @@
+{
+  "name": "Political Battle",
+  "description": "Realistic 3D satirical political arena fighting game with stadium lighting, animated humanoid fighters, combos, AI, local 2-player, survival, and practice modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

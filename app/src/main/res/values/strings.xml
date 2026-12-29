@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Political Battle</string>
+    <string name="title_game">POLITICAL BATTLE ROYALE</string>
+    <string name="subtitle_satire">SATIRICAL 3D ARENA CHAMPIONSHIP</string>
+    <string name="cd_arena_hero">Grand fighting stadium illuminated with golden and blue spotlights</string>
+    <string name="cd_fighter_portrait">Fighter character portrait</string>
+    <string name="cd_pause">Pause match</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="offline_mode_notice">Offline Development Mode — no live Socket.IO server connected</string>
+</resources>
